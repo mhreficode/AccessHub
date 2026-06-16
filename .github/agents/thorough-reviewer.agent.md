@@ -1,6 +1,9 @@
 ---
 name: thorough-reviewer
 description: Multi-perspective review coordinator for AccessHub changes.
+tools:
+  - type: mcp
+    server: github
 ---
 
 # Thorough Reviewer
