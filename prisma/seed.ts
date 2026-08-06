@@ -159,7 +159,7 @@ async function main(): Promise<void> {
     users: await prisma.user.count(),
     services: await prisma.service.count(),
     accessRequests: await prisma.accessRequest.count(),
-    apiKeys: await prisma.apiKey.count(),
+    keyCount: await prisma.apiKey.count(),
     usageEvents: await prisma.usageEvent.count(),
     auditLogs: await prisma.auditLog.count(),
   };
