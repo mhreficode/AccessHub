@@ -6,9 +6,8 @@
 export const ACCESS_TTL_DAYS = 30;
 
 export function addDays(date: Date, days: number): Date {
-  const copy = new Date(date.getTime());
-  copy.setDate(copy.getDate() + days);
-  return copy;
+  // Exact 24h ms arithmetic (not local-calendar setDate) so DST shifts can't add/remove an hour.
+  return new Date(date.getTime() + days * 24 * 60 * 60 * 1000);
 }
 
 export function daysBetween(from: Date, to: Date): number {
